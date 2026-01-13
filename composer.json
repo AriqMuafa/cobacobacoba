@@ -12,21 +12,16 @@
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
-<<<<<<< HEAD
-=======
         "laravel/breeze": "^2.3",
->>>>>>> 88bdc472069def2f8aa1a9dcf8e80f5a96801d3f
         "laravel/pail": "^1.2.2",
         "laravel/pint": "^1.24",
         "laravel/sail": "^1.41",
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.6",
-<<<<<<< HEAD
         "phpunit/phpunit": "^11.5.3"
-=======
         "pestphp/pest": "*",
         "pestphp/pest-plugin-laravel": "*"
->>>>>>> 88bdc472069def2f8aa1a9dcf8e80f5a96801d3f
+
     },
     "autoload": {
         "psr-4": {
